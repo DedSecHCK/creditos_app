@@ -1,0 +1,1 @@
+console.log('export-db: pendiente de implementar (lectura DB desde dispositivo).');

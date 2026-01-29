@@ -1,0 +1,1 @@
+console.log('verify-schema: pendiente de implementar.');

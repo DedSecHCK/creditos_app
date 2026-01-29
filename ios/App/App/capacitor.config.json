@@ -1,0 +1,10 @@
+{
+	"appId": "com.example.creditosapp",
+	"appName": "creditos_app",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"packageClassList": [
+		"CapacitorSQLitePlugin",
+		"FilesystemPlugin"
+	]
+}
